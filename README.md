@@ -23,6 +23,32 @@ Este repositorio es una vitrina pública del proyecto. La implementación comple
 - 🧩 Diseño adaptable a diferentes procesos empresariales.
 - 🛠️ Posibilidad de personalización según las necesidades del negocio.
 
+## 📸 Demostración de funcionalidades
+
+### 👋 Inicio de conversación
+
+AURA inicia la interacción con el usuario y presenta las opciones disponibles para facilitar la navegación y atención.
+
+![Inicio de conversación](assets/demo/saludo.png)
+
+### ❓ Preguntas frecuentes (FAQ)
+
+Permite automatizar respuestas a consultas frecuentes, facilitando el acceso a información y reduciendo la necesidad de atención manual para consultas repetitivas.
+
+![Preguntas frecuentes](assets/demo/FAQ.png)
+
+### 🙋 Transferencia a atención humana
+
+Cuando una solicitud requiere intervención de una persona, el flujo contempla la transferencia de la conversación para continuar con una atención personalizada.
+
+![Transferencia a atención humana](assets/demo/HumanHandoff.png)
+
+### 📅 Proceso de reservas
+
+El chatbot guía al usuario durante el proceso de reserva, automatizando la interacción y facilitando la gestión de la solicitud.
+
+![Proceso de reservas](assets/demo/bookingprocess.png)
+
 ## 🧰 Tecnologías utilizadas
 
 | Tecnología | Uso |
